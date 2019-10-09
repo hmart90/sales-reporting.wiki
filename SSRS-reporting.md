@@ -48,8 +48,7 @@ Once deployment is successfull, you create shared dataset from the stored proced
 4. Tabular if its a list, or Matrix if its going to be a pivot.
 5. In tabular select every field and move to 'Details'.
 6. Next and name the report.
-**First thing to do when opened!**
-7. In the left open datasets, you will see a Dataset1. Right click and open dataset properties (NOT conver to shared dataset!). When panel opens you will see that you can select 'use shared dataset', click it and select from list. Also name it the same way as the shared dataset.
+7. **First thing to do when opened!** In the left open datasets, you will see a Dataset1. Right click and open dataset properties (NOT conver to shared dataset!). When panel opens you will see that you can select 'use shared dataset', click it and select from list. Also name it the same way as the shared dataset.
 8. If the stored procedure had parameters they will appear in parameters. By right clicking you can change the Label name (not the variable name).
 9. _Optional_ If you want to populate dropdown for selectors (like supplier lists).
 10. Add new dataset on the left panel, next to the one existing. Select a shared dataset, usually it already exists (like SubSupplierList). Name it also.
